@@ -6,7 +6,7 @@
   intelligence, Software and product development, Technology innovation, Startup growth
 - 🏆 Codeforces: [Chetanhere](https://codeforces.com/profile/Chetanhere)
 
-PROFILE
+# PROFILE
 
 First-year Computer Science and Engineering student at IIT Madras with a strong curiosity about
 artificial intelligence, emerging technologies and entrepreneurship. I enjoy exploring AI models
