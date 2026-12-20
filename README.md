@@ -1,23 +1,22 @@
 # Hi, I'm Sai Chetan
 
 - 🎓 B.Tech CSE @ IIT Madras
-- 🏅 INMO, INPhO, INChO (Top 1%) Qualifier
-- 💻 Interests: Systems Programming, C/C++, Competitive Programming, Entrepreneurship, Artificial
-  intelligence, Software and product development, Technology innovation, Startup growth
+- 🏅 INMO, INPhO & INChO Qualifier (Top 1% in NSEP/NSEC)
+- 💻 Interests: Systems Programming, Competitive Programming, AI Tools, and Early-Stage Product Building
 - 🏆 Codeforces: [Chetanhere](https://codeforces.com/profile/Chetanhere)
 
-## PROFILE
+## Profile
 
-First-year Computer Science and Engineering student at IIT Madras with a strong curiosity about
-artificial intelligence, emerging technologies and entrepreneurship. I enjoy exploring AI models
-and tools, programming in C++, and creating technology-focused digital content. Interested in
-contributing to early-stage products while learning how startups are built.
+First-year Computer Science and Engineering student at IIT Madras with a strong curiosity for artificial intelligence, systems programming, and entrepreneurship. I enjoy exploring AI models and developer tools, solving algorithmic problems in C/C++, and building technology-focused content and products.
 
 ## Tech Stack
+
 - **Languages:** C, C++
-- **Tools:** Linux, Git, GDB, VS Code, OpenCode, Claude, Python 3, FFmpeg and other AI tools.
+- **Systems & Dev Tools:** Linux, Git, GDB, VS Code, FFmpeg
+- **AI & Productivity:** Claude, OpenCode, and local LLM workflows
 
 ## Current Focus
-- Building C/Linux utilities for Systems coursework
-- Solving Codeforces Div. 3 / Div. 2 contests<!--
 
+- Building C/Linux utilities for Systems coursework
+- Solving Codeforces Div. 3 / Div. 2 contests
+- Exploring practical AI integrations and developer tooling
