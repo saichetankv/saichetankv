@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Sai Chetan
 
-<!--
-**saichetankv/saichetankv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🎓 B.Tech CSE @ IIT Madras
+- 🏅 INMO, INPhO, INChO (Top 1%) Qualifier
+- 💻 Interests: Systems Programming, C/C++, Competitive Programming, Entrepreneurship, Artificial
+  intelligence, Software and product development, Technology innovation, Startup growth
+- 🏆 Codeforces: [Chetanhere](https://codeforces.com/profile/Chetanhere)
 
-Here are some ideas to get you started:
+PROFILE
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+First-year Computer Science and Engineering student at IIT Madras with a strong curiosity about
+artificial intelligence, emerging technologies and entrepreneurship. I enjoy exploring AI models
+and tools, programming in C++, and creating technology-focused digital content. Interested in
+contributing to early-stage products while learning how startups are built.
+
+## Tech Stack
+- **Languages:** C, C++
+- **Tools:** Linux, Git, GDB, VS Code, OpenCode, Claude, Python 3, FFmpeg and other AI tools.
+
+## Current Focus
+- Building C/Linux utilities for Systems coursework
+- Solving Codeforces Div. 3 / Div. 2 contests<!--
+
